@@ -1,0 +1,12 @@
+{
+  "name": "aikit-trading-checkup",
+  "version": "0.5.1",
+  "description": "Sourced, dated exchange facts, order rule check, trading error explainer and a rule checker for trading-bot code (Python, Pine Script, MQL5). Information only, not financial advice.",
+  "mcpServers": {
+    "aikit": {
+      "httpUrl": "https://api.tradingcheckup.com/aikit/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
